@@ -1,0 +1,19 @@
+# Node
+node_modules/
+
+# Env
+.env
+.env.local
+
+# Frontend build
+frontend/dist/
+
+# Backend logs
+backend/logs/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
